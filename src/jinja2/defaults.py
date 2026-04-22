@@ -22,7 +22,7 @@ LINE_COMMENT_PREFIX: str | None = None
 TRIM_BLOCKS = False
 LSTRIP_BLOCKS = False
 NEWLINE_SEQUENCE: "te.Literal['\\n', '\\r\\n', '\\r']" = "\n"
-KEEP_TRAILING_NEWLINE = True
+KEEP_TRAILING_NEWLINE = False
 
 # default filters, tests and namespace
 
